@@ -10,7 +10,7 @@ bookings, tickets and flights.
 | [`functions/`](functions/) | `create function` scripts, including trigger functions (empty for now) |
 | [`procedures/`](procedures/) | `create procedure` scripts (empty for now) |
 | [`views/`](views/) | `create view` scripts (empty for now) |
-| [`practice_tasks.sql`](practice_tasks.sql) | Practice queries that only read data |
+| [`practice_tasks/`](practice_tasks/) | Practice queries that only read data |
 
 ## Changes
 
@@ -28,3 +28,9 @@ set search_path to bookings, public;
 
 **Change 1 drops and replaces `bookings.tickets`.** Make a backup, or be ready to
 reload the demo database.
+
+## Practice tasks
+
+| Script | What it does |
+| --- | --- |
+| [`airplane_occupancy.sql`](practice_tasks/airplane_occupancy.sql) | Share of seats taken on each flight, showing the 10 emptiest flights that have boarding passes |

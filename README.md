@@ -15,7 +15,7 @@ DB_2026/
 │   ├── functions/
 │   ├── procedures/
 │   ├── views/
-│   └── practice_tasks.sql  practice queries
+│   └── practice_tasks/     practice queries
 └── coursework/
     ├── lab1/ ... lab8/
     └── final_prep/
